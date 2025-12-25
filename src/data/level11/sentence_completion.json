@@ -1,0 +1,34 @@
+[
+    {
+        "id": "sc_001",
+        "type": "sentence_completion",
+        "difficulty": 1,
+        "tags": [
+            "vocabulary"
+        ],
+        "instruction": "Choose the word that best completes the sentence.",
+        "content": {
+            "text": "The librarian asked the students to be ______ while they read."
+        },
+        "options": [
+            {
+                "id": "opt_1",
+                "text": "loud"
+            },
+            {
+                "id": "opt_2",
+                "text": "quiet"
+            },
+            {
+                "id": "opt_3",
+                "text": "hungry"
+            },
+            {
+                "id": "opt_4",
+                "text": "fast"
+            }
+        ],
+        "correctOptionId": "opt_2",
+        "explanation": "Libraries are quiet places."
+    }
+]

@@ -1,0 +1,130 @@
+[
+    {
+        "id": "va_001",
+        "type": "verbal_analogies",
+        "difficulty": 1,
+        "tags": [
+            "antonyms"
+        ],
+        "instruction": "Choose the word that completes the analogy.",
+        "content": {
+            "text": "Hot is to Cold as Up is to..."
+        },
+        "options": [
+            {
+                "id": "opt_1",
+                "text": "High"
+            },
+            {
+                "id": "opt_2",
+                "text": "Down"
+            },
+            {
+                "id": "opt_3",
+                "text": "Sky"
+            },
+            {
+                "id": "opt_4",
+                "text": "Low"
+            }
+        ],
+        "correctOptionId": "opt_2",
+        "explanation": "Hot and Cold are opposites. The opposite of Up is Down."
+    },
+    {
+        "id": "va_002",
+        "type": "verbal_analogies",
+        "difficulty": 2,
+        "tags": [
+            "classification"
+        ],
+        "instruction": "Choose the word that completes the analogy.",
+        "content": {
+            "text": "Bird is to Feathers as Dog is to..."
+        },
+        "options": [
+            {
+                "id": "opt_1",
+                "text": "Bark"
+            },
+            {
+                "id": "opt_2",
+                "text": "Fur"
+            },
+            {
+                "id": "opt_3",
+                "text": "Tail"
+            },
+            {
+                "id": "opt_4",
+                "text": "Paws"
+            }
+        ],
+        "correctOptionId": "opt_2",
+        "explanation": "Birds are covered in feathers. Dogs are covered in fur."
+    },
+    {
+        "id": "va_003",
+        "type": "verbal_analogies",
+        "difficulty": 1,
+        "tags": [
+            "synonyms"
+        ],
+        "instruction": "Choose the word that completes the analogy.",
+        "content": {
+            "text": "Big is to Large as Small is to..."
+        },
+        "options": [
+            {
+                "id": "opt_1",
+                "text": "Huge"
+            },
+            {
+                "id": "opt_2",
+                "text": "Tiny"
+            },
+            {
+                "id": "opt_3",
+                "text": "Giant"
+            },
+            {
+                "id": "opt_4",
+                "text": "Heavy"
+            }
+        ],
+        "correctOptionId": "opt_2",
+        "explanation": "Big and Large are synonyms. Small and Tiny are synonyms."
+    },
+    {
+        "id": "va_004",
+        "type": "verbal_analogies",
+        "difficulty": 2,
+        "tags": [
+            "object_function"
+        ],
+        "instruction": "Choose the word that completes the analogy.",
+        "content": {
+            "text": "Chef is to Cooking as Artist is to..."
+        },
+        "options": [
+            {
+                "id": "opt_1",
+                "text": "Singing"
+            },
+            {
+                "id": "opt_2",
+                "text": "Painting"
+            },
+            {
+                "id": "opt_3",
+                "text": "Running"
+            },
+            {
+                "id": "opt_4",
+                "text": "Writing"
+            }
+        ],
+        "correctOptionId": "opt_2",
+        "explanation": "A chef's job is cooking. An artist's job (commonly) is painting."
+    }
+]

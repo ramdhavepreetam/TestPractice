@@ -1,0 +1,721 @@
+{
+  "exam_info": {
+    "title": "BRAIN PLAY - Practice Questions for Cognitive Abilities Test™ (CogAT®) Form 7 and 8",
+    "level": "5th Grade - Level 11",
+    "total_questions": 176,
+    "source_file": "TestingMom.com.pdf",
+    "copyright": "TestingMom.com"
+  },
+  "batteries": [
+    {
+      "id": "verbal",
+      "name": "Verbal Battery",
+      "sections": [
+        {
+          "name": "Verbal Analogies",
+          "time_limit": "10 minutes",
+          "instructions": "Figure out the relationship between the first pair of words. Then, choose the answer that relates to the third word in the same way.",
+          "questions": [
+            {
+              "id": 1,
+              "text": "dentist: teeth :: farmer:",
+              "options": {
+                "A": "labor",
+                "B": "fertilizer",
+                "C": "crops",
+                "D": "ranch",
+                "E": "tractor"
+              },
+              "answer": "C",
+              "rationale": "A dentist takes care of teeth and a farmer takes care of crops"
+            },
+            {
+              "id": 2,
+              "text": "wolf: howl :: horn:",
+              "options": {
+                "A": "bicycle",
+                "B": "beep",
+                "C": "noise",
+                "D": "warn",
+                "E": "car"
+              },
+              "answer": "B",
+              "rationale": "a wolf howls and a horn beeps"
+            },
+            {
+              "id": 3,
+              "text": "queen: crown :: dog:",
+              "options": {
+                "A": "German Shepherd",
+                "B": "walk",
+                "C": "puppy",
+                "D": "animal",
+                "E": "collar"
+              },
+              "answer": "E",
+              "rationale": "a queen wears a crown and a dog wears a collar"
+            },
+            {
+              "id": 4,
+              "text": "March: spring :: October :",
+              "options": {
+                "A": "autumn",
+                "B": "Halloween",
+                "C": "leaves",
+                "D": "cool",
+                "E": "November"
+              },
+              "answer": "A",
+              "rationale": "March is in spring, October is in autumn"
+            },
+            {
+              "id": 5,
+              "text": "coin: penny :: book:",
+              "options": {
+                "A": "library",
+                "B": "read",
+                "C": "chapter",
+                "D": "biography",
+                "E": "paragraph"
+              },
+              "answer": "D",
+              "rationale": "penny is a type of coin, biography is a type of book"
+            },
+            {
+              "id": 6,
+              "text": "hire: fire :: accomplish:",
+              "options": {
+                "A": "succeed",
+                "B": "fail",
+                "C": "conclude",
+                "D": "produce",
+                "E": "finish"
+              },
+              "answer": "B",
+              "rationale": "hire/fire are opposites, accomplish/fail are opposites"
+            },
+            {
+              "id": 7,
+              "text": "carpet: rug :: dinner:",
+              "options": {
+                "A": "chicken",
+                "B": "snack",
+                "C": "supper",
+                "D": "fork",
+                "E": "brunch"
+              },
+              "answer": "C",
+              "rationale": "carpet/rug are synonyms, dinner/supper are synonyms"
+            },
+            {
+              "id": 8,
+              "text": "iron: straighten :: anchor:",
+              "options": {
+                "A": "hold",
+                "B": "metal",
+                "C": "ship",
+                "D": "heavy",
+                "E": "release"
+              },
+              "answer": "A",
+              "rationale": "iron straightens clothes, anchor holds a boat"
+            },
+            {
+              "id": 9,
+              "text": "lotion: soothes :: fire :",
+              "options": {
+                "A": "hot",
+                "B": "fireplace",
+                "C": "flame",
+                "D": "warms",
+                "E": "grill"
+              },
+              "answer": "D",
+              "rationale": "lotion soothes dry skin, fire warms cold skin"
+            },
+            {
+              "id": 10,
+              "text": "grate: fireplace :: rack:",
+              "options": {
+                "A": "turkey",
+                "B": "cool",
+                "C": "metal",
+                "D": "cookies",
+                "E": "oven"
+              },
+              "answer": "E",
+              "rationale": "grate holds wood in fireplace, rack holds food in oven"
+            },
+            {
+              "id": 11,
+              "text": "cast: broken bone :: shirt:",
+              "options": {
+                "A": "wrinkle",
+                "B": "torso",
+                "C": "sweater",
+                "D": "pattern",
+                "E": "cover"
+              },
+              "answer": "B",
+              "rationale": "cast covers a broken bone, shirt covers the torso"
+            },
+            {
+              "id": 12,
+              "text": "cool: freezing :: full:",
+              "options": {
+                "A": "overflowing",
+                "B": "container",
+                "C": "empty",
+                "D": "open",
+                "E": "drip"
+              },
+              "answer": "A",
+              "rationale": "increasing degree: cool to freezing, full to overflowing"
+            },
+            {
+              "id": 13,
+              "text": "spider: tarantula :: paper:",
+              "options": {
+                "A": "pen",
+                "B": "letter",
+                "C": "construction",
+                "D": "write",
+                "E": "tree"
+              },
+              "answer": "C",
+              "rationale": "tarantula is a type of spider, construction is a type of paper"
+            },
+            {
+              "id": 14,
+              "text": "tiny: miniature :: safe :",
+              "options": {
+                "A": "money",
+                "B": "score",
+                "C": "protected",
+                "D": "carefree",
+                "E": "harmful"
+              },
+              "answer": "C",
+              "rationale": "tiny/miniature are synonyms, safe/protected are synonyms"
+            },
+            {
+              "id": 15,
+              "text": "brawl: disagreement :: gulp:",
+              "options": {
+                "A": "tea",
+                "B": "cup",
+                "C": "thirsty",
+                "D": "sip",
+                "E": "7-11"
+              },
+              "answer": "D",
+              "rationale": "brawl is more serious than disagreement, gulp is more than sip"
+            },
+            {
+              "id": 16,
+              "text": "cord: vacuum :: blade :",
+              "options": {
+                "A": "sharp",
+                "B": "fan",
+                "C": "cut",
+                "D": "spin",
+                "E": "turn"
+              },
+              "answer": "B",
+              "rationale": "cord is part of a vacuum, blade is part of a fan"
+            },
+            {
+              "id": 17,
+              "text": "story: tale :: price:",
+              "options": {
+                "A": "money",
+                "B": "sale",
+                "C": "purchase",
+                "D": "debt",
+                "E": "cost"
+              },
+              "answer": "E",
+              "rationale": "story/tale are synonyms, price/cost are synonyms"
+            },
+            {
+              "id": 18,
+              "text": "fowl: bird :: swine :",
+              "options": {
+                "A": "hog",
+                "B": "mud",
+                "C": "bacon",
+                "D": "pen",
+                "E": "animal"
+              },
+              "answer": "A",
+              "rationale": "fowl/bird are synonyms, swine/hog are synonyms"
+            },
+            {
+              "id": 19,
+              "text": "aural: oral :: berth:",
+              "options": {
+                "A": "bunk",
+                "B": "body",
+                "C": "birth",
+                "D": "bath",
+                "E": "breathe"
+              },
+              "answer": "C",
+              "rationale": "homophones: aural/oral, berth/birth"
+            },
+            {
+              "id": 20,
+              "text": "decide: hesitate :: silent:",
+              "options": {
+                "A": "secret",
+                "B": "speak",
+                "C": "quiet",
+                "D": "mute",
+                "E": "hush"
+              },
+              "answer": "B",
+              "rationale": "antonyms: decide/hesitate, silent/speak"
+            },
+            {
+              "id": 21,
+              "text": "know: knew :: keep:",
+              "options": {
+                "A": "keeps",
+                "B": "keeper",
+                "C": "kepted",
+                "D": "keeped",
+                "E": "kept"
+              },
+              "answer": "E",
+              "rationale": "present to past tense: know/knew, keep/kept"
+            },
+            {
+              "id": 22,
+              "text": "glue: bind :: brake:",
+              "options": {
+                "A": "car",
+                "B": "stop",
+                "C": "squeal",
+                "D": "pedal",
+                "E": "tire"
+              },
+              "answer": "B",
+              "rationale": "glue is used to bind, brake is used to stop"
+            },
+            {
+              "id": 23,
+              "text": "life jacket: save :: medicine:",
+              "options": {
+                "A": "heal",
+                "B": "doctor",
+                "C": "tablet",
+                "D": "sick",
+                "E": "prescription"
+              },
+              "answer": "A",
+              "rationale": "life jacket is used to save, medicine is used to heal"
+            },
+            {
+              "id": 24,
+              "text": "concrete: pillow :: lava:",
+              "options": {
+                "A": "volcano",
+                "B": "burning",
+                "C": "ice",
+                "D": "magma",
+                "E": "flowing"
+              },
+              "answer": "C",
+              "rationale": "opposites: concrete(hard)/pillow(soft), lava(hot)/ice(cold)"
+            }
+          ]
+        },
+        {
+          "name": "Sentence Completion",
+          "time_limit": "10 minutes",
+          "instructions": "Choose the word that best completes the sentence.",
+          "questions": [
+            {
+              "id": 1,
+              "text": "The excited children ran _____ to the playground.",
+              "options": {
+                "A": "steadily",
+                "B": "safely",
+                "C": "slowly",
+                "D": "silently",
+                "E": "eagerly"
+              },
+              "answer": "E",
+              "rationale": "Matches 'excited' enthusiasm."
+            },
+            {
+              "id": 2,
+              "text": "The dog's bark was loud and _____",
+              "options": {
+                "A": "cheerful",
+                "B": "quiet",
+                "C": "gentle",
+                "D": "fierce",
+                "E": "steady"
+              },
+              "answer": "D",
+              "rationale": "Matches 'loud' intensity."
+            },
+            {
+              "id": 3,
+              "text": "The scientist used a microscope to _____ the tiny organisms.",
+              "options": {
+                "A": "magnify",
+                "B": "measure",
+                "C": "destroy",
+                "D": "capture",
+                "E": "organize"
+              },
+              "answer": "A",
+              "rationale": "Microscopes magnify objects."
+            },
+            {
+              "id": 4,
+              "text": "The music at the concert was so beautiful that it brought _____ to some people's eyes.",
+              "options": {
+                "A": "smiles",
+                "B": "laughter",
+                "C": "tears",
+                "D": "applause",
+                "E": "silence"
+              },
+              "answer": "C",
+              "rationale": "Emotional response to beauty."
+            },
+            {
+              "id": 5,
+              "text": "The football coach gave the team a _____ speech to motivate them.",
+              "options": {
+                "A": "boring",
+                "B": "confusing",
+                "C": "uplifting",
+                "D": "challenging",
+                "E": "critical"
+              },
+              "answer": "C",
+              "rationale": "Motivating speeches are uplifting."
+            },
+            {
+              "id": 6,
+              "text": "The teachers had to _____ the toys and put them away after the children were done playing.",
+              "options": {
+                "A": "break",
+                "B": "share",
+                "C": "buy",
+                "D": "clean",
+                "E": "hide"
+              },
+              "answer": "D",
+              "rationale": "Cleaning up after playing."
+            },
+            {
+              "id": 7,
+              "text": "The marathon runner was determined to _____ the finish line.",
+              "options": {
+                "A": "avoid",
+                "B": "reach",
+                "C": "postpone",
+                "D": "discover",
+                "E": "hide"
+              },
+              "answer": "B",
+              "rationale": "Goal is to reach the line."
+            },
+            {
+              "id": 8,
+              "text": "The students were asked to _____ the fractions to simplest form on their worksheets.",
+              "options": {
+                "A": "add",
+                "B": "subtract",
+                "C": "multiply",
+                "D": "divide",
+                "E": "reduce"
+              },
+              "answer": "E",
+              "rationale": "Simplifying fractions means reducing them."
+            },
+            {
+              "id": 9,
+              "text": "Detectives carefully examine _____ to gather clues about the crime.",
+              "options": {
+                "A": "suspects",
+                "B": "witnesses",
+                "C": "victims",
+                "D": "evidence",
+                "E": "alibis"
+              },
+              "answer": "D",
+              "rationale": "Evidence provides clues."
+            },
+            {
+              "id": 10,
+              "text": "Students were asked by their teacher to _____ the fractions to simplest form on their worksheets.",
+              "options": {
+                "A": "add",
+                "B": "subtract",
+                "C": "multiply",
+                "D": "divide",
+                "E": "reduce"
+              },
+              "answer": "E",
+              "rationale": "Simplifying fractions means reducing them."
+            }
+          ]
+        },
+        {
+          "name": "Verbal Classification",
+          "time_limit": "10 minutes",
+          "instructions": "Choose one word that goes with the first 3 words in the same way.",
+          "questions": [
+            {
+              "id": 1,
+              "text": "Lively Energetic Active",
+              "options": {
+                "A": "Tired",
+                "B": "Lazy",
+                "C": "Exhausted",
+                "D": "Enthusiastic",
+                "E": "Quiet"
+              },
+              "answer": "D",
+              "rationale": "High energy levels."
+            },
+            {
+              "id": 2,
+              "text": "Circle Rectangle Triangle",
+              "options": {
+                "A": "Square",
+                "B": "Shape",
+                "C": "Figure",
+                "D": "Geometry",
+                "E": "Math"
+              },
+              "answer": "A",
+              "rationale": "Types of shapes."
+            },
+            {
+              "id": 3,
+              "text": "Trustworthy Responsible Dependable",
+              "options": {
+                "A": "Carefree",
+                "B": "Reliable",
+                "C": "Inept",
+                "D": "Exempt",
+                "E": "Attentive"
+              },
+              "answer": "B",
+              "rationale": "Synonyms for reliable."
+            },
+            {
+              "id": 4,
+              "text": "Drum Triangle Tambourine",
+              "options": {
+                "A": "Cymbals",
+                "B": "Music",
+                "C": "Band",
+                "D": "Trumpet",
+                "E": "Violin"
+              },
+              "answer": "A",
+              "rationale": "Percussion instruments."
+            },
+            {
+              "id": 5,
+              "text": "Maple Oak Pine",
+              "options": {
+                "A": "Brown",
+                "B": "Bark",
+                "C": "Spruce",
+                "D": "Evergreen",
+                "E": "Artificial"
+              },
+              "answer": "C",
+              "rationale": "Types of trees."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quantitative",
+      "name": "Quantitative Battery",
+      "sections": [
+        {
+          "name": "Number Analogies",
+          "time_limit": "10 minutes",
+          "instructions": "Figure out the rule that the first two pairs of numbers follow. Apply to the third pair.",
+          "questions": [
+            {
+              "id": 1,
+              "text": "[100 -> 25] [76 -> 19] [36 -> ?]",
+              "options": {
+                "A": "9",
+                "B": "4",
+                "C": "18",
+                "D": "6",
+                "E": "8"
+              },
+              "answer": "A",
+              "rationale": "divide first number by 4"
+            },
+            {
+              "id": 2,
+              "text": "[99 -> 91] [17 -> 9] [58 -> ?]",
+              "options": {
+                "A": "48",
+                "B": "49",
+                "C": "50",
+                "D": "51",
+                "E": "52"
+              },
+              "answer": "C",
+              "rationale": "subtract 8 from first number"
+            },
+            {
+              "id": 3,
+              "text": "[12 -> 24] [8 -> 16] [0 -> ?]",
+              "options": {
+                "A": "2",
+                "B": "10",
+                "C": "0",
+                "D": "8",
+                "E": "12"
+              },
+              "answer": "C",
+              "rationale": "multiply first number by 2"
+            }
+          ]
+        },
+        {
+          "name": "Number Puzzles",
+          "time_limit": "10 minutes",
+          "instructions": "What number replaces the ? or the symbol to make the equation true?",
+          "questions": [
+            {
+              "id": 1,
+              "text": "34 / 34 = $",
+              "options": {
+                "A": "34",
+                "B": "17",
+                "C": "14",
+                "D": "7",
+                "E": "1"
+              },
+              "answer": "E",
+              "rationale": "34 divided by 34 = 1"
+            },
+            {
+              "id": 2,
+              "text": "21 - ? = 21",
+              "options": {
+                "A": "21",
+                "B": "7",
+                "C": "10",
+                "D": "0",
+                "E": "1"
+              },
+              "answer": "D",
+              "rationale": "21 - 0 = 21"
+            }
+          ]
+        },
+        {
+          "name": "Number Series",
+          "time_limit": "10 minutes",
+          "instructions": "Choose the number that comes next to continue the pattern or follow the rule.",
+          "questions": [
+            {
+              "id": 1,
+              "text": "28 32 36 40 44 ___",
+              "options": {
+                "A": "46",
+                "B": "47",
+                "C": "48",
+                "D": "49",
+                "E": "50"
+              },
+              "answer": "C",
+              "rationale": "add 4"
+            },
+            {
+              "id": 2,
+              "text": "13 22 31 40 49 ___",
+              "options": {
+                "A": "54",
+                "B": "55",
+                "C": "56",
+                "D": "57",
+                "E": "58"
+              },
+              "answer": "E",
+              "rationale": "add 9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nonverbal",
+      "name": "Nonverbal Battery",
+      "note": "Visual content. Questions map to image figures in the source PDF.",
+      "sections": [
+        {
+          "name": "Figure Matrices",
+          "time_limit": "10 minutes",
+          "instructions": "Look at the visual patterns. Select the figure that completes the matrix.",
+          "questions": [
+            {
+              "id": 1,
+              "answer": "E",
+              "rationale": "90-degree counter-clockwise rotation"
+            },
+            {
+              "id": 2,
+              "answer": "B",
+              "rationale": "inside element moves to the opposite place inside the figure"
+            }
+          ]
+        },
+        {
+          "name": "Paper Folding",
+          "time_limit": "10 minutes",
+          "instructions": "Select the image showing how the folded paper will look when unfolded.",
+          "questions": [
+            {
+              "id": 1,
+              "answer": "C",
+              "rationale": "Visual spatial folding pattern"
+            },
+            {
+              "id": 2,
+              "answer": "A",
+              "rationale": "Visual spatial folding pattern"
+            }
+          ]
+        },
+        {
+          "name": "Figure Classification",
+          "time_limit": "10 minutes",
+          "instructions": "Select the figure that shares the same characteristic as the first three figures.",
+          "questions": [
+            {
+              "id": 1,
+              "answer": "D",
+              "rationale": "an oval with 1 blue dot at the end"
+            },
+            {
+              "id": 2,
+              "answer": "B",
+              "rationale": "the dark tiles never touch each other"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

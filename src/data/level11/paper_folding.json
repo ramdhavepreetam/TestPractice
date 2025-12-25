@@ -1,0 +1,34 @@
+[
+    {
+        "id": "pf_001",
+        "type": "paper_folding",
+        "difficulty": 3,
+        "tags": [
+            "spatial"
+        ],
+        "instruction": "A piece of paper is folded and punched. Select the option that shows how it will look when unfolded.",
+        "content": {
+            "imageUrl": "https://placehold.co/400x200?text=Fold+Sequence"
+        },
+        "options": [
+            {
+                "id": "opt_1",
+                "imageUrl": "https://placehold.co/150x150?text=Unfold1"
+            },
+            {
+                "id": "opt_2",
+                "imageUrl": "https://placehold.co/150x150?text=Unfold2"
+            },
+            {
+                "id": "opt_3",
+                "imageUrl": "https://placehold.co/150x150?text=Unfold3"
+            },
+            {
+                "id": "opt_4",
+                "imageUrl": "https://placehold.co/150x150?text=Unfold4"
+            }
+        ],
+        "correctOptionId": "opt_1",
+        "explanation": "The hole is punched through two layers, creating two holes symmetrically."
+    }
+]

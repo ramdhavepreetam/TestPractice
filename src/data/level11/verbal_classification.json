@@ -1,0 +1,34 @@
+[
+    {
+        "id": "vc_001",
+        "type": "verbal_classification",
+        "difficulty": 1,
+        "tags": [
+            "categories"
+        ],
+        "instruction": "Three words belong to the same group. Choose the fourth word that belongs to that group.",
+        "content": {
+            "text": "Apple, Banana, Orange"
+        },
+        "options": [
+            {
+                "id": "opt_1",
+                "text": "Carrot"
+            },
+            {
+                "id": "opt_2",
+                "text": "Grape"
+            },
+            {
+                "id": "opt_3",
+                "text": "Lettuce"
+            },
+            {
+                "id": "opt_4",
+                "text": "Bread"
+            }
+        ],
+        "correctOptionId": "opt_2",
+        "explanation": "Apple, Banana, and Orange are all fruits. Grape is also a fruit. Carrot and Lettuce are vegetables."
+    }
+]

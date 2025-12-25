@@ -1,0 +1,34 @@
+[
+    {
+        "id": "ns_001",
+        "type": "number_series",
+        "difficulty": 1,
+        "tags": [
+            "sequences"
+        ],
+        "instruction": "What number comes next in the series?",
+        "content": {
+            "text": "2, 4, 6, 8, ..."
+        },
+        "options": [
+            {
+                "id": "opt_1",
+                "text": "9"
+            },
+            {
+                "id": "opt_2",
+                "text": "10"
+            },
+            {
+                "id": "opt_3",
+                "text": "12"
+            },
+            {
+                "id": "opt_4",
+                "text": "11"
+            }
+        ],
+        "correctOptionId": "opt_2",
+        "explanation": "The pattern is adding 2 to each number."
+    }
+]

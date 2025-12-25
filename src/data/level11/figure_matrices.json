@@ -1,0 +1,39 @@
+[
+    {
+        "id": "fm_001",
+        "type": "figure_matrices",
+        "difficulty": 2,
+        "tags": [
+            "visual"
+        ],
+        "instruction": "Select the figure that completes the matrix.",
+        "content": {
+            "matrixGrid": [
+                "https://placehold.co/150x150?text=A",
+                "https://placehold.co/150x150?text=B",
+                "https://placehold.co/150x150?text=C",
+                "?"
+            ]
+        },
+        "options": [
+            {
+                "id": "opt_1",
+                "imageUrl": "https://placehold.co/150x150?text=Ans1"
+            },
+            {
+                "id": "opt_2",
+                "imageUrl": "https://placehold.co/150x150?text=Ans2"
+            },
+            {
+                "id": "opt_3",
+                "imageUrl": "https://placehold.co/150x150?text=Ans3"
+            },
+            {
+                "id": "opt_4",
+                "imageUrl": "https://placehold.co/150x150?text=Ans4"
+            }
+        ],
+        "correctOptionId": "opt_2",
+        "explanation": "Top row shapes are solid, bottom row shapes are outlined."
+    }
+]

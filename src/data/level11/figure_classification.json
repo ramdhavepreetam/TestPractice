@@ -1,0 +1,38 @@
+[
+    {
+        "id": "fc_001",
+        "type": "figure_classification",
+        "difficulty": 2,
+        "tags": [
+            "visual_grouping"
+        ],
+        "instruction": "The first three figures are alike in some way. Choose the fourth figure that belongs to the group.",
+        "content": {
+            "matrixGrid": [
+                "https://placehold.co/150x150?text=Fig1",
+                "https://placehold.co/150x150?text=Fig2",
+                "https://placehold.co/150x150?text=Fig3"
+            ]
+        },
+        "options": [
+            {
+                "id": "opt_1",
+                "imageUrl": "https://placehold.co/150x150?text=Opt1"
+            },
+            {
+                "id": "opt_2",
+                "imageUrl": "https://placehold.co/150x150?text=Opt2"
+            },
+            {
+                "id": "opt_3",
+                "imageUrl": "https://placehold.co/150x150?text=Opt3"
+            },
+            {
+                "id": "opt_4",
+                "imageUrl": "https://placehold.co/150x150?text=Opt4"
+            }
+        ],
+        "correctOptionId": "opt_3",
+        "explanation": "All figures are triangles."
+    }
+]

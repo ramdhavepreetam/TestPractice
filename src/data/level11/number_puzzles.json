@@ -1,0 +1,34 @@
+[
+    {
+        "id": "np_001",
+        "type": "number_puzzles",
+        "difficulty": 2,
+        "tags": [
+            "algebra"
+        ],
+        "instruction": "Solve for the missing number (?) to make the equation true.",
+        "content": {
+            "text": "5 + ? = 12"
+        },
+        "options": [
+            {
+                "id": "opt_1",
+                "text": "6"
+            },
+            {
+                "id": "opt_2",
+                "text": "7"
+            },
+            {
+                "id": "opt_3",
+                "text": "8"
+            },
+            {
+                "id": "opt_4",
+                "text": "9"
+            }
+        ],
+        "correctOptionId": "opt_2",
+        "explanation": "12 - 5 = 7."
+    }
+]

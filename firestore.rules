@@ -1,0 +1,41 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Helper function to check if the user is signed in
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    // Helper function to check if the user is accessing their own document
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    // Rules for the 'users' collection
+    // Helper function to check if the user is a parent of the target user
+    function isParentOf(userId) {
+      let userDoc = get(/databases/$(database)/documents/users/$(userId));
+      return userDoc != null && userDoc.data.parentId == request.auth.uid;
+    }
+
+    // Rules for the 'users' collection
+    match /users/{userId} {
+      // Allow data read/write if the user sends the request for their own document
+      allow read, write: if isOwner(userId);
+      
+      // Allow creating a child profile if the user is a parent (authenticated)
+      allow create: if isSignedIn(); 
+    }
+    
+    // Allow parents to query for their children
+    // Note: Queries must match security rules
+    match /users/{childId} {
+      allow read: if isSignedIn() && resource.data.parentId == request.auth.uid;
+    }
+
+    // Rules for test sessions
+    match /test_sessions/{sessionId} {
+      allow read, write: if isSignedIn();
+    }
+  }
+}
